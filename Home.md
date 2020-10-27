@@ -1,1 +1,1 @@
-Welcome to the target-clone wiki!
+Mac Setup: https://github.com/Chaboi45/target-clone/wiki/Mac-Setup
